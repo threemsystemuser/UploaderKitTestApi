@@ -1,0 +1,6 @@
+@UploaderKitTestApi_HostAddress = http://localhost:5262
+
+GET {{UploaderKitTestApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
